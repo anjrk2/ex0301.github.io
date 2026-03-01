@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>랜덤 포토 전시회</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://picsum.photos" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header-inner">
+          <div class="logo">Virtual Gallery</div>
+          <nav class="nav">
+            <button id="shuffleButton" class="btn primary">이미지 다시 뽑기</button>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="hero">
+          <div class="hero-text">
+            <h1>랜덤 포토 전시회</h1>
+            <p>
+              [랜덤 이미지 API]로부터 매번 새로 뽑힌 200×200 픽셀 작품들을 감상해보세요.
+            </p>
+            <p class="hero-sub">
+              이미지를 클릭하면 확대하여 감상할 수 있고, 상단 버튼으로 전시를 다시
+              꾸밀 수 있습니다.
+            </p>
+          </div>
+        </section>
+
+        <section class="gallery-section">
+          <h2 class="section-title">오늘의 전시</h2>
+          <div id="gallery" class="gallery-grid"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>이미지 제공: </span>
+        <a href="https://picsum.photos/200" target="_blank" rel="noopener noreferrer">
+          Lorem Picsum (랜덤 이미지 API)
+        </a>
+      </footer>
+    </div>
+
+    <div id="lightbox" class="lightbox hidden">
+      <div class="lightbox-backdrop"></div>
+      <div class="lightbox-content">
+        <button id="lightboxClose" class="lightbox-close" aria-label="닫기">×</button>
+        <img id="lightboxImage" src="" alt="확대된 작품" />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
